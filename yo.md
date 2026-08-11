@@ -5,11 +5,11 @@ Soy una profesional en formación apasionada por la **investigación clínica** 
 ## Trayectoria académica y personal
 Tengo 24 años, nací en **Guatemala**, aunque he vivido la mayor parte de mi vida en **Colombia**. Mi familia se traslado a Bogotá cuando yo tenía 2 años y aquí complete mi formación de colegio. A los 14 años tuve la oportunidad de vivir un año en **Houston, Texas** lo que amplió mi perspectiva y me permitió mejorar mi ingles. 
 
-## Formación actual
+## Formación actual :mortar_board:
 - **Pregrado:** Medicina en la Universidad Javeriana
 - **Posgrado:** Maestria en epidemiología clínica y bioestadística en la universidad javeriana (primer semestre - coterminal)
 
-## Intereses profesionales 
+## Intereses profesionales :books:
 Mi objetivo es desarrollarme en **investigación y análisis de datos en salud**. Estoy especialmente interesada en: 
 
 - **Industria farmacéutica** y desarrollo de fármacos
